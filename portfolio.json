@@ -1,0 +1,47 @@
+{
+  "aflah": {
+    "name": "AFLAH_DEV",
+    "title": "Web Developer | AI Developer | Product Builder",
+    "bio": "A 14 y/o Developer and Founder from Kerala",
+    "github": "https://github.com/aflahalungal77-lab",
+    "projects": [
+      {
+        "name": "Zoro AI",
+        "description": "AI-powered chatbot project",
+        "url": "https://zoro-ai-mocha.vercel.app"
+      },
+      {
+        "name": "Krezi",
+        "description": "A creativity and learning platform for students",
+        "url": "https://YOUR-KREZI-URL"
+      },
+      {
+        "name": "DevX",
+        "description": "Developer-focused project",
+        "url": "https://YOUR-DEVX-URL"
+      }
+    ],
+    "skills": [
+      "Python",
+      "JavaScript",
+      "TypeScript",
+      "React",
+      "Next.js",
+      "Node.js",
+      "FastAPI",
+      "Supabase",
+      "PostgreSQL",
+      "AI Engineering",
+      "Machine Learning",
+      "Git",
+      "GitHub",
+      "Vercel"
+    ],
+    "achievements": [
+      "14-year-old Founder of Krezi, a creativity platform"
+    ],
+    "contact": {
+      "email": "aflahalungal77@gmail.com"
+    }
+  }
+}
