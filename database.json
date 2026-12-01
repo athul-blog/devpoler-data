@@ -8,22 +8,20 @@
       "password_hash": "pbkdf2_sha256$600000$53c7d1b27abbcd4305a3faa476ba90fd$d36d0e88ed7292a2df2377d1213bbbf1bef1bbee1d5266e2a7251d84a9985bfc",
       "verified": true,
       "created_at": "2026-12-01T11:11:01Z"
-    }
-  },
-  "pending": {
-    "aflahalungal77@gmail.com": {
-      "name": "Muhammed Aflha A",
+    },
+    "aflah": {
+      "id": "usr_FoxKVvIqkJUV",
       "username": "aflah",
+      "name": "Muhammed Aflha A",
       "email": "aflahalungal77@gmail.com",
       "password_hash": "pbkdf2_sha256$600000$1e412d74cad759ceb2316097b4a01a7d$83fcee76f62fff31d8ca569d3494dc0cc8e46587c9c536951ceb56654400b6af",
-      "otp_hash": "ae072a17bfac5202f02465347684da60092748f501cb6beebb713e256ce399b4",
-      "created_at": 1796130709,
-      "last_sent_at": 1796130709,
-      "expires_at": 1796131309,
-      "attempts": 0
+      "verified": true,
+      "created_at": "2026-12-01T13:13:36Z"
     }
   },
+  "pending": {},
   "email_index": {
-    "athul.is.back.now@gmail.com": "athul"
+    "athul.is.back.now@gmail.com": "athul",
+    "aflahalungal77@gmail.com": "aflah"
   }
 }
