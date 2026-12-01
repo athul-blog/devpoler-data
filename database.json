@@ -1,17 +1,17 @@
 {
-  "users": {},
-  "pending": {
-    "athul.is.back.now@gmail.com": {
-      "name": "Athul vinod .M",
+  "users": {
+    "athul": {
+      "id": "usr_eoZtOJwYwf",
       "username": "athul",
+      "name": "Athul vinod .M",
       "email": "athul.is.back.now@gmail.com",
       "password_hash": "pbkdf2_sha256$600000$53c7d1b27abbcd4305a3faa476ba90fd$d36d0e88ed7292a2df2377d1213bbbf1bef1bbee1d5266e2a7251d84a9985bfc",
-      "otp_hash": "a14e995e465136044f7cc3fd7b4ab9ec06cd5d69889652ef2b5adff33e18a5d8",
-      "created_at": 1796123411,
-      "last_sent_at": 1796123411,
-      "expires_at": 1796124011,
-      "attempts": 0
+      "verified": true,
+      "created_at": "2026-12-01T11:11:01Z"
     }
   },
-  "email_index": {}
+  "pending": {},
+  "email_index": {
+    "athul.is.back.now@gmail.com": "athul"
+  }
 }
