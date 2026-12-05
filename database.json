@@ -17,23 +17,21 @@
       "password_hash": "pbkdf2_sha256$600000$1e412d74cad759ceb2316097b4a01a7d$83fcee76f62fff31d8ca569d3494dc0cc8e46587c9c536951ceb56654400b6af",
       "verified": true,
       "created_at": "2026-12-01T13:13:36Z"
-    }
-  },
-  "pending": {
-    "muhammedaflahdev1@gmail.com": {
-      "name": "John Vargese",
+    },
+    "johnvargese123": {
+      "id": "usr_YtXicA4eatKT",
       "username": "johnvargese123",
+      "name": "John Vargese",
       "email": "muhammedaflahdev1@gmail.com",
       "password_hash": "pbkdf2_sha256$600000$fe38a3f33c89d5cd713e86d5975a80ff$4632243a5823c667487a44f50f359bf169ba4d659a08799f3877419f42695f6e",
-      "otp_hash": "2c25b5e46f4582d7965591c780938e406eac4a9a38d467faca5cafb64e408b20",
-      "created_at": 1796483305,
-      "last_sent_at": 1796483305,
-      "expires_at": 1796483905,
-      "attempts": 0
+      "verified": true,
+      "created_at": "2026-12-05T15:08:54Z"
     }
   },
+  "pending": {},
   "email_index": {
     "athul.is.back.now@gmail.com": "athul",
-    "aflahalungal77@gmail.com": "aflah"
+    "aflahalungal77@gmail.com": "aflah",
+    "muhammedaflahdev1@gmail.com": "johnvargese123"
   }
 }
