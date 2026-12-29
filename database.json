@@ -35,24 +35,22 @@
       "password_hash": "pbkdf2_sha256$600000$b008520c7d323b9b0dc20bbbea59e56e$2157d3ee8b50835a7d9fb7d2b27b32b11bae8e4d392f85d1575896f6097e48d2",
       "verified": true,
       "created_at": "2026-12-05T15:12:20Z"
-    }
-  },
-  "pending": {
-    "mhdrasilcm@gmail.com": {
-      "name": "MUHAMMED RASIL CM",
+    },
+    "mhdrasilcm": {
+      "id": "usr_kYaCXYXiZXr",
       "username": "mhdrasilcm",
+      "name": "MUHAMMED RASIL CM",
       "email": "mhdrasilcm@gmail.com",
       "password_hash": "pbkdf2_sha256$600000$140e6c6d40126690d4cc3d5b401acd03$b0799ff26b410a191481ab93fd2b283c9cc987cd3b051ace568a6baaaa31d9e8",
-      "otp_hash": "f959715b9ebf0805a2eac0e42195055257a0beffe5db326cba28efd313aed613",
-      "created_at": 1798546696,
-      "last_sent_at": 1798546696,
-      "expires_at": 1798547296,
-      "attempts": 0
+      "verified": true,
+      "created_at": "2026-12-29T12:18:42Z"
     }
   },
+  "pending": {},
   "email_index": {
     "aflahalungal77@gmail.com": "aflah",
     "muhammedaflahdev1@gmail.com": "johnvargese123",
-    "shibilaa93@gmail.com": "shine"
+    "shibilaa93@gmail.com": "shine",
+    "mhdrasilcm@gmail.com": "mhdrasilcm"
   }
 }
